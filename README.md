@@ -62,5 +62,5 @@
 * Frontend: React, Tailwind, redux toolkit
 * Backend: Node.js, Express.js
 * Database: MongoDB
-* Authentication: JWT
+* Authentication: JWT, crypto
 * deleted token : Redis
